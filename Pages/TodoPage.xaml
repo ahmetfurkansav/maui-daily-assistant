@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="GorselOdev3.Pages.TodoPage"
+    Title="Todo List">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Entry x:Name="todoEntry"
+               Placeholder="Yeni todo gir"/>
+
+        <Button Text="Ekle"
+                Clicked="AddTodo"/>
+
+        <CollectionView x:Name="todoList">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <HorizontalStackLayout>
+                        <Label Text="{Binding title}"
+                               FontSize="18"
+                               HorizontalOptions="StartAndExpand"/>
+
+                        <Button Text="Sil"
+                                TextColor="Red"
+                                Clicked="DeleteTodo"/>
+                    </HorizontalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+
+</ContentPage>

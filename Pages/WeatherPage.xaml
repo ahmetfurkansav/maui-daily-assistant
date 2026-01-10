@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="GorselOdev3.Pages.WeatherPage"
+    Title="Hava Durumu (MGM)"
+    BackgroundColor="{AppThemeBinding 
+        Light={StaticResource BgLight},
+        Dark={StaticResource BgDark}}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="15" Spacing="20">
+
+            <!-- BAŞLIK -->
+            <Label Text="🌤️ Meteoroloji Genel Müdürlüğü"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="{AppThemeBinding 
+                       Light={StaticResource TextLight},
+                       Dark={StaticResource TextDark}}"/>
+
+            <!-- AÇIKLAMA -->
+            <Label Text="5 Günlük Tahmin (Görsel Kaynak)"
+                   FontSize="14"
+                   HorizontalOptions="Center"
+                   TextColor="Gray"/>
+
+            <!-- ŞEHİRLER -->
+            <CollectionView x:Name="cityList">
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+
+                        <Frame Padding="10"
+                               Margin="10"
+                               CornerRadius="20"
+                               HasShadow="True">
+
+                            <VerticalStackLayout Spacing="10">
+
+                                <!-- ŞEHİR ADI -->
+                                <Label Text="{Binding Name}"
+                                       FontSize="20"
+                                       FontAttributes="Bold"
+                                       HorizontalOptions="Center"
+                                       TextColor="{AppThemeBinding 
+                                           Light={StaticResource TextLight},
+                                           Dark={StaticResource TextDark}}"/>
+
+                                <!-- MGM GÖRSELİ -->
+                                <WebView Source="{Binding Source}"
+                                             HeightRequest="300"/>
+
+
+                            </VerticalStackLayout>
+
+                        </Frame>
+
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

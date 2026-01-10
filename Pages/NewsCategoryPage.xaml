@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="GorselOdev3.Pages.NewsCategoryPage"
+    Title="Haber Kategorileri">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Button Text="Manşet" Clicked="GoManset" TextColor="{AppThemeBinding Light={StaticResource TextLight},
+                             Dark={StaticResource TextDark}}"/>
+        <Button Text="Son Dakika" Clicked="GoSonDakika" TextColor="{AppThemeBinding Light={StaticResource TextLight},
+                             Dark={StaticResource TextDark}}"/>
+        <Button Text="Gündem" Clicked="GoGundem" TextColor="{AppThemeBinding Light={StaticResource TextLight},
+                             Dark={StaticResource TextDark}}"/>
+        <Button Text="Ekonomi" Clicked="GoEkonomi" TextColor="{AppThemeBinding Light={StaticResource TextLight},
+                             Dark={StaticResource TextDark}}"/>
+        <Button Text="Spor" Clicked="GoSpor" TextColor="{AppThemeBinding Light={StaticResource TextLight},
+                             Dark={StaticResource TextDark}}"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

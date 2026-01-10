@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="GorselOdev3.Pages.CurrencyPage"
+    Title="Piyasalar"
+    BackgroundColor="{AppThemeBinding 
+        Light={StaticResource BgLight},
+        Dark={StaticResource BgDark}}">
+
+    <!-- 🔹 GRID: Loader üstte, içerik altta -->
+    <Grid>
+
+        <!-- 🔄 LOADING -->
+        <ActivityIndicator x:Name="loader"
+                           IsRunning="True"
+                           IsVisible="True"
+                           VerticalOptions="Center"
+                           HorizontalOptions="Center"
+                           Color="{AppThemeBinding 
+                               Light={StaticResource TextLight},
+                               Dark={StaticResource TextDark}}"/>
+
+        <!-- 📜 SAYFA İÇERİĞİ -->
+        <ScrollView x:Name="contentArea"
+                    IsVisible="False">
+
+            <VerticalStackLayout Spacing="20" Padding="0,10">
+
+                <!-- 🔁 KAYAN GÖRSELLER -->
+                <CarouselView HeightRequest="360"
+                              Margin="10,0"
+                              IndicatorView="indicator">
+
+                    <CarouselView.ItemsSource>
+                        <x:Array Type="{x:Type x:String}">
+                            <x:String>banner1.png</x:String>
+                            <x:String>banner2.png</x:String>
+                            <x:String>banner3.png</x:String>
+                        </x:Array>
+                    </CarouselView.ItemsSource>
+
+                    <CarouselView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame CornerRadius="18"
+                                   Padding="0"
+                                   Margin="5"
+                                   HasShadow="True">
+                                <Image Source="{Binding}"
+                                       Aspect="AspectFill"/>
+                            </Frame>
+                        </DataTemplate>
+                    </CarouselView.ItemTemplate>
+
+                </CarouselView>
+
+                <IndicatorView x:Name="indicator"
+                               HorizontalOptions="Center"
+                               IndicatorColor="#CCCCCC"
+                               SelectedIndicatorColor="#666666"/>
+
+                <!-- 💱 DÖVİZ BAŞLIK -->
+                <Label Text="💱 Döviz Kurları"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       Margin="15,10,0,0"
+                       TextColor="{AppThemeBinding 
+                           Light={StaticResource TextLight},
+                           Dark={StaticResource TextDark}}"/>
+
+                <!-- 💱 DÖVİZ LİSTESİ -->
+                <CollectionView x:Name="rateList"
+                                Margin="0,0,0,10">
+
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="12,6"
+                                   Padding="16"
+                                   CornerRadius="16"
+                                   HasShadow="True">
+
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+
+                                    <Label Text="{Binding Icon}"
+                                           FontSize="26"
+                                           VerticalOptions="Center"/>
+
+                                    <Label Grid.Column="1"
+                                           Text="{Binding Name}"
+                                           FontSize="20"
+                                           FontAttributes="Bold"
+                                           Margin="12,0"
+                                           VerticalOptions="Center"
+                                           TextColor="{AppThemeBinding 
+                                               Light={StaticResource TextLight},
+                                               Dark={StaticResource TextDark}}"/>
+
+                                    <Label Grid.Column="2"
+                                           Text="{Binding Value}"
+                                           FontSize="20"
+                                           VerticalOptions="Center"
+                                           TextColor="{AppThemeBinding 
+                                               Light={StaticResource TextLight},
+                                               Dark={StaticResource TextDark}}"/>
+
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+
+                </CollectionView>
+
+                
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>

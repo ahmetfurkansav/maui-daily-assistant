@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GorselOdev3", "GorselOdev3.csproj", "{7819C327-7184-4BA5-B138-4E99B1CFB103}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7819C327-7184-4BA5-B138-4E99B1CFB103}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7819C327-7184-4BA5-B138-4E99B1CFB103}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7819C327-7184-4BA5-B138-4E99B1CFB103}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{7819C327-7184-4BA5-B138-4E99B1CFB103}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7819C327-7184-4BA5-B138-4E99B1CFB103}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7819C327-7184-4BA5-B138-4E99B1CFB103}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF6892E5-9B99-424F-86F2-FC73789E62FA}
+	EndGlobalSection
+EndGlobal
