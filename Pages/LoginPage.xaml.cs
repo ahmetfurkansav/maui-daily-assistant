@@ -25,7 +25,7 @@ public partial class LoginPage : ContentPage
         }
         else
         {
-            await DisplayAlert("Hata", "Giriş başarısız", "Tamam");
+            await DisplayAlert("Hata", "GiriÅŸ baÅŸarÄ±sÄ±z", "Tamam");
         }
     }
 

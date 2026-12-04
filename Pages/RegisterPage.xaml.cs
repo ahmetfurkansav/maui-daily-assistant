@@ -20,10 +20,10 @@ public partial class RegisterPage : ContentPage
 
         if (success)
         {
-            await DisplayAlert("Başarılı", "Kayıt oluşturuldu", "Tamam");
+            await DisplayAlert("BaÅŸarÄ±lÄ±", "KayÄ±t oluÅŸturuldu", "Tamam");
             await Navigation.PopAsync();
         }
         else
-            await DisplayAlert("Hata", "Kayıt başarısız", "Tamam");
+            await DisplayAlert("Hata", "KayÄ±t baÅŸarÄ±sÄ±z", "Tamam");
     }
 }

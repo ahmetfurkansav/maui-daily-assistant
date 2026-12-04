@@ -14,7 +14,7 @@ public partial class WeatherPage : ContentPage
     {
         cityList.ItemsSource = new List<SehirHavaDurumu>
         {
-            new() { Name = "ÞEHÝR ADINI GÝR!" },
+            new() { Name = "ÅžEHÄ°R ADINI GÄ°R!" },
             new() { Name = "Istanbul" },
             new() { Name = "Trabzon" }
         };
